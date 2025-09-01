@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: n8n-ingress
+  namespace: n8n
+  annotations:
+    kubernetes.io/ingress.class: "gce"
+    networking.gke.io/managed-certificates: "n8n-cert"
+    kubernetes.io/ingress.allow-http: "false"  # Force HTTPS
+    networking.gke.io/v1beta1.FrontendConfig: "n8n-frontendconfig"
+spec:
+  rules:
+  - host: n8n.pwcnextsandbox.com
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: n8n-service
+            port:
+              number: 5678

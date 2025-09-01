@@ -1,0 +1,23 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: n8n-ingress
+  namespace: n8n
+  annotations:
+    kubernetes.io/ingress.class: "gce"
+    # Enable HTTPS redirect
+    kubernetes.io/ingress.allow-http: "false"
+    # Use the reserved static IP
+    kubernetes.io/ingress.global-static-ip-name: "n8n-static-ip"
+spec:
+  rules:
+  - host: pwcnext.n8n.com
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: n8n-service
+            port:
+              number: 5678
