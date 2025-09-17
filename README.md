@@ -293,8 +293,29 @@ gcloud compute network-endpoint-groups describe k8s1-4f97364b-n8n-n8n-service-56
 
 ```
 
+## Claude AI Interaction Guidelines
+
+To ensure efficient and accurate responses from Claude when making code requests, please adhere to the following guidelines:
+
+1.  **Be Specific and Clear:** Clearly state your objective. Instead of "fix this code," try "Refactor `functionName` in `filePath.js` to improve readability and performance, specifically focusing on `areaOfInterest`."
+
+2.  **Provide Full Context:** Always include relevant code snippets, file paths, and any dependencies. If a function relies on other parts of the codebase, provide those as well. For example, if you want to modify a function, include its current implementation.
+
+3.  **Specify Desired Output:** Describe what you expect Claude to return. Do you need a complete file, a function, a code snippet, or just a conceptual approach? For example, "Provide the updated `filePath.js` with the modified `functionName`."
+
+4.  **Outline Constraints and Requirements:** Mention any limitations, preferred libraries, coding standards, or performance considerations. For instance, "Ensure the solution is compatible with Node.js v16 and uses `async/await` for asynchronous operations."
+
+5.  **Explain the Problem/Goal:** Clearly articulate the problem you're trying to solve or the goal you're trying to achieve with the code request. This helps Claude understand the 'why' behind your request.
+
+6.  **Break Down Complex Requests:** For large or complex tasks, consider breaking them into smaller, manageable requests. This allows for iterative development and easier debugging.
+
+7.  **Reference Existing Patterns:** If there's an existing coding pattern or style in the repository you'd like Claude to follow, point it out. For example, "Please follow the error handling pattern used in `anotherFile.js`."
+
+By following these guidelines, you will help Claude provide more precise, relevant, and actionable code solutions.
+
 # About
 * [x.com/iliazlobin](https://x.com/iliazlobin)
 * [linkedin.com/in/iliazlobin](https://www.linkedin.com/in/iliazlobin)
 * [youtube.com/@iliazlobin](https://www.youtube.com/@iliazlobin)
 * [mailto:contact@iliazlobin.com](mailto:contact@iliazlobin.com)
+
